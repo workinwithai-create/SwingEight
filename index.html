@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SwingEight — pocket lock desk</title>
+  <meta name="description" content="Eight-bar live swing and ghost-note pocket so a rigid loop locks and finishes." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="tap-gate" class="gate">
+    <button id="tap-btn">Tap to start audio</button>
+    <p>iOS silent switch mutes Web Audio.</p>
+  </div>
+  <main>
+    <p class="eyebrow">WorkinWithAI · live chairs</p>
+    <h1>SwingEight</h1>
+    <p class="lead">Pocket lock desk. Generators and AI loops sit on the grid and never swing. Session players add deterministic ghosts, accents, and chair trade-offs so the eight bars lock and the track finishes. Live FluidR3 piano, upright, nylon, kit, trumpet, violin. Not a form cut. Not a key change. Not a tag.</p>
+    <p class="status" id="status">Seating chairs…</p>
+    <p class="eyebrow">Groove</p>
+    <div class="row" id="grooves"></div>
+    <p class="eyebrow">Recipe</p>
+    <div class="row" id="recipes"></div>
+    <p class="eyebrow">BPM <input type="number" id="bpm" min="60" max="180" value="92" /> · Key <select id="key"><option value="0">C</option><option value="-3" selected>A minor</option><option value="2">D</option><option value="-5">G</option></select> · Bars <select id="bars"><option value="4">4</option><option value="8" selected>8</option></select></p>
+    <div class="bars" id="bars-ui"></div>
+    <div id="playhead" class="playhead"></div>
+    <h2>Punch list</h2>
+    <pre id="punch"></pre>
+  </main>
+  <div class="dock">
+    <button id="playA">A · Straight loop</button>
+    <button id="playB">B · Swing lock</button>
+    <button id="play8">8 · Lock only</button>
+    <button class="ghost" id="stop">Stop</button>
+    <button class="ghost" id="copy">Copy punch</button>
+    <button class="ghost" id="export-wav">Export WAV</button>
+    <button class="ghost" id="export-mid">Export MIDI</button>
+  </div>
+  <p id="export-status"></p>
+  <script src="./app.js"></script>
+</body>
+</html>
